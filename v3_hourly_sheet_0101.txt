@@ -1,0 +1,65 @@
+
+===================================================================================================================
+======================================== HOURLY TRIGGER SHEET - 2027-01-01 ========================================
+======================= (V3 Portfolio Grinder | Fortuna Master Ruleset — June 17 v1.4_PROD) =======================
+===================================================================================================================
+
+
+--- 09 PM --------------------------------------------------------------------------------------------------------
+  21:03 | Tampa Bay Downs      | R8  | F:9  | D:0.812 | P:14K   | SI: 7.0 | F1: 3.0 | F2: 4.0 | G2: 1.0 | T
+    (No matching strategies)
+
+  21:05 | Fair Grounds         | R4  | F:7  | D:1.000 | P:11K   | SI: 7.7 | F1: 2.2 | F2: 5.5 | G2: 3.3 | T
+    >> X_FullBox (FB7_FULL_FIELD_BOX) | Mult: 0.05x
+      [ ] FB7_FULL_FIELD_BOX                       ($84 ) [ ] Chalk=N [ ] Juv=N
+
+  21:10 | Belmont Park         | R10 | F:10 | D:1.062 | P:28K   | SI:10.0 | F1: 5.0 | F2: 5.0 | G2: 0.0 | T
+    (No matching strategies)
+
+  21:19 | Gulfstream Park      | R9  | F:9  | D:0.625 | P:78K   | SI: 8.0 | F1: 3.5 | F2: 4.5 | G2: 1.0 | T
+    (No matching strategies)
+
+  21:28 | Oaklawn              | R7  | F:11 | D:0.750 | P:39K   | SI: 7.5 | F1: 3.5 | F2: 4.0 | G2: 0.5 | T
+    (No matching strategies)
+
+  21:35 | Fair Grounds         | R5  | F:11 | D:1.000 | P:15K   | SI: 7.0 | F1: 3.0 | F2: 4.0 | G2: 1.0 | T
+    (No matching strategies)
+
+  21:40 | Tampa Bay Downs      | R9  | F:14 | D:1.062 | P:14K   | SI: 9.5 | F1: 4.5 | F2: 5.0 | G2: 0.5 | T
+    (No matching strategies)
+
+  21:58 | Oaklawn              | R8  | F:10 | D:0.750 | P:37K   | SI: 8.5 | F1: 4.0 | F2: 4.5 | G2: 0.5 | T
+    (No matching strategies)
+
+
+--- 10 PM --------------------------------------------------------------------------------------------------------
+  22:05 | Fair Grounds         | R6  | F:6  | D:0.750 | P:34K   | SI: 6.5 | F1: 3.0 | F2: 3.5 | G2: 0.5 | T
+    >> X_FullBox (FB6_FULL_FIELD_BOX) | Mult: 0.05x
+      [ ] FB6_FULL_FIELD_BOX                       ($36 ) [ ] Chalk=N [ ] Juv=N
+
+  22:26 | Oaklawn              | R9  | F:13 | D:1.000 | P:73K   | SI: 8.5 | F1: 3.5 | F2: 5.0 | G2: 1.5 | T
+    (No matching strategies)
+
+  22:35 | Fair Grounds         | R7  | F:9  | D:0.688 | P:33K   | SI: 7.0 | F1: 3.0 | F2: 4.0 | G2: 1.0 | T
+    (No matching strategies)
+
+  22:54 | Oaklawn              | R10 | F:13 | D:1.062 | P:31K   | SI: 8.5 | F1: 4.0 | F2: 4.5 | G2: 0.5 | T
+    (No matching strategies)
+
+  22:55 | Turfway Park         | R1  | F:14 | D:0.812 | P:14K   | SI: 8.5 | F1: 4.0 | F2: 4.5 | G2: 0.5 | T
+    >>> Skip 2? (Race 1)
+
+
+--- 11 PM --------------------------------------------------------------------------------------------------------
+  23:05 | Fair Grounds         | R8  | F:8  | D:0.750 | P:13K   | SI: 9.0 | F1: 4.0 | F2: 5.0 | G2: 1.0 | T
+    >> C_Surgical (TRI145_C_SURGICAL) | Mult: 0.1x
+      [ ] TRI145_C_SURGICAL                        ($18 ) [ ] Chalk=N [ ] Juv=N
+
+  23:25 | Turfway Park         | R2  | F:11 | D:0.812 | P:24K   | SI: 8.5 | F1: 4.0 | F2: 4.5 | G2: 0.5 | T
+    >>> Skip 2? (Race 2)
+
+  23:35 | Fair Grounds         | R9  | F:10 | D:0.750 | P:10K   | SI: 9.5 | F1: 4.0 | F2: 5.5 | G2: 1.5 | T
+    (No matching strategies)
+
+  23:55 | Turfway Park         | R3  | F:13 | D:1.000 | P:23K   | SI: 8.5 | F1: 4.0 | F2: 4.5 | G2: 0.5 | T
+    (No matching strategies)
